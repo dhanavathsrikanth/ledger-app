@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_add_expense_short">Add Expense</string>
+    <string name="shortcut_add_expense_long">Log New Expense</string>
+    <string name="shortcut_scan_receipt_short">Scan Receipt</string>
+    <string name="shortcut_scan_receipt_long">Scan Bill with OCR</string>
+    <string name="widget_description">Shows Today\'s Spend, Remaining Budget, and quick Add Expense.</string>
+</resources>

@@ -1,0 +1,14 @@
+# Built APK / release binaries
+*.apk
+*.aab
+*.ipa
+
+# APK analysis binary artifacts
+apk-analysis/*.dex
+apk-analysis/*.so
+
+# OS & Python
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/

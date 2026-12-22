@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="add_expense"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_input_add"
+        android:shortcutShortLabel="@string/shortcut_add_expense_short"
+        android:shortcutLongLabel="@string/shortcut_add_expense_long">
+        <intent
+            android:action="com.ledgerfinance.app.SHORTCUT_ADD_EXPENSE"
+            android:targetPackage="com.ledgerfinance.app"
+            android:targetClass="com.ledgerfinance.ledger.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="scan_receipt"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:shortcutShortLabel="@string/shortcut_scan_receipt_short"
+        android:shortcutLongLabel="@string/shortcut_scan_receipt_long">
+        <intent
+            android:action="com.ledgerfinance.app.SHORTCUT_SCAN_RECEIPT"
+            android:targetPackage="com.ledgerfinance.app"
+            android:targetClass="com.ledgerfinance.ledger.MainActivity" />
+    </shortcut>
+</shortcuts>
